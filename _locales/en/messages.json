@@ -1,0 +1,323 @@
+{
+  "extName": {
+    "message": "Is It AI?"
+  },
+  "extDescription": {
+    "message": "Shows when a picture or video was made with AI, so you know what you are looking at."
+  },
+  "labelAria": {
+    "message": "Made with AI. Show details"
+  },
+  "madeWithAI": {
+    "message": "Made with AI"
+  },
+  "textPicture": {
+    "message": "A computer program created this picture. It may show places, people or events that never existed."
+  },
+  "textVideo": {
+    "message": "A computer program created or changed this video. It may show people or events that never happened."
+  },
+  "howWeKnow": {
+    "message": "How we know:"
+  },
+  "reasonSite": {
+    "message": "it comes from a website that makes AI pictures"
+  },
+  "reasonFile": {
+    "message": "the picture file says it was made with AI"
+  },
+  "reasonYouTube": {
+    "message": "YouTube marked this video as made with AI"
+  },
+  "guideLink": {
+    "message": "How to spot AI yourself"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "closeNotice": {
+    "message": "Close notice"
+  },
+  "noticeAria": {
+    "message": "Is It AI? notice"
+  },
+  "siteTitle": {
+    "message": "This website makes AI pictures"
+  },
+  "siteText": {
+    "message": "Pictures here are created by a computer program and may show things that never happened."
+  },
+  "onThisPage": {
+    "message": "On this page"
+  },
+  "thisPage": {
+    "message": "This page"
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "videosOne": {
+    "message": "$COUNT$ AI video",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "videosMany": {
+    "message": "$COUNT$ AI videos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "picturesOne": {
+    "message": "$COUNT$ AI picture",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "picturesMany": {
+    "message": "$COUNT$ AI pictures",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "and": {
+    "message": " and "
+  },
+  "eachHasLabel": {
+    "message": "Each one has a small %CHIP% label. Tap it to learn more."
+  },
+  "rowYouTube": {
+    "message": "Marked by YouTube"
+  },
+  "rowSite": {
+    "message": "From a website that makes AI pictures"
+  },
+  "rowFile": {
+    "message": "Marked in the picture file"
+  },
+  "noneBig": {
+    "message": "No AI labels found"
+  },
+  "noneText": {
+    "message": "Nothing on this page is marked as made with AI."
+  },
+  "aiSiteText": {
+    "message": "Pictures here are created by a computer program."
+  },
+  "unavailableBig": {
+    "message": "Not available here"
+  },
+  "unavailableText": {
+    "message": "Open a normal website to check its pictures."
+  },
+  "noteTitle": {
+    "message": "No label does not mean real"
+  },
+  "noteText": {
+    "message": "We only spot AI content that is marked. Stay careful, especially with surprising news or requests for money."
+  },
+  "checkedOne": {
+    "message": "$COUNT$ picture checked",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "checkedMany": {
+    "message": "$COUNT$ pictures checked",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "g_title": {
+    "message": "How to spot AI content · Is It AI?"
+  },
+  "g_h1": {
+    "message": "How to spot AI content"
+  },
+  "g_lead": {
+    "message": "Computers can now make pictures, videos, voices and texts that look real. This short guide helps you tell the difference and stay safe."
+  },
+  "g_labelH2": {
+    "message": "What the AI label means"
+  },
+  "g_labelP": {
+    "message": "When you see %CHIP% in the corner of a picture or video, a computer program made it. Tap the label to see how we know."
+  },
+  "g_fileH3": {
+    "message": "Marked in the picture file"
+  },
+  "g_fileP": {
+    "message": "The program that made it left a note inside the file."
+  },
+  "g_siteH3": {
+    "message": "From an AI picture website"
+  },
+  "g_siteP": {
+    "message": "It comes from a site known for making AI pictures."
+  },
+  "g_ytH3": {
+    "message": "Marked by YouTube"
+  },
+  "g_ytP": {
+    "message": "YouTube labelled the video as made with AI. We show our sign on the video."
+  },
+  "g_warnP": {
+    "message": "Many AI pictures carry no mark at all, so we cannot spot them. Use the questions below for everything you see."
+  },
+  "g_qH2": {
+    "message": "Five quick questions"
+  },
+  "g_q1t": {
+    "message": "Who posted it?"
+  },
+  "g_q1p": {
+    "message": "A page you know and trust, or an account you have never heard of?"
+  },
+  "g_q2t": {
+    "message": "Does it look too perfect?"
+  },
+  "g_q2p": {
+    "message": "Very smooth skin, glowing light and flawless scenes are common in AI pictures."
+  },
+  "g_q3t": {
+    "message": "Look at the details"
+  },
+  "g_q3p": {
+    "message": "Hands, writing on signs and things in the background are often strange or blurred."
+  },
+  "g_q4t": {
+    "message": "Does anyone else show it?"
+  },
+  "g_q4p": {
+    "message": "Real news usually appears on several trusted news sites, not just one post."
+  },
+  "g_q5t": {
+    "message": "Is it rushing you?"
+  },
+  "g_q5p": {
+    "message": "Fake content often wants you to share, click or pay right now. Slow down."
+  },
+  "g_carefulH2": {
+    "message": "Be extra careful with"
+  },
+  "g_c1t": {
+    "message": "Calls asking for money"
+  },
+  "g_c1p": {
+    "message": "A voice can be copied. If “family” asks for money, hang up and call them back on a number you know."
+  },
+  "g_c2t": {
+    "message": "Famous people selling things"
+  },
+  "g_c2p": {
+    "message": "Videos of celebrities praising products or investments are often made with AI."
+  },
+  "g_c3t": {
+    "message": "Shocking news pictures"
+  },
+  "g_c3p": {
+    "message": "Disasters, arrests and scandals are easy to fake. Check a trusted news site first."
+  },
+  "g_unsureH2": {
+    "message": "If you are not sure"
+  },
+  "g_u1": {
+    "message": "<b>Don’t share it</b> until you know it is real."
+  },
+  "g_u2": {
+    "message": "<b>Ask someone you trust</b>, like a family member or friend."
+  },
+  "g_u3": {
+    "message": "<b>Search the picture</b>: right-click it and choose “Search image with Google” to see where else it appears."
+  },
+  "g_foot": {
+    "message": "Is It AI? works only in your browser. Nothing you see is sent to us."
+  },
+  "pauseHere": {
+    "message": "Pause here"
+  },
+  "resumeHere": {
+    "message": "Turn back on"
+  },
+  "pauseAria": {
+    "message": "Pause Is It AI? on $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "resumeAria": {
+    "message": "Turn Is It AI? back on for $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "pausedBig": {
+    "message": "Paused on this site"
+  },
+  "pausedText": {
+    "message": "Labels are switched off on $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "w_title": {
+    "message": "Welcome · Is It AI?"
+  },
+  "w_h1": {
+    "message": "Welcome to Is It AI?"
+  },
+  "w_lead": {
+    "message": "From now on, pictures and videos marked as made with AI get a small %CHIP% label in the corner."
+  },
+  "w_tapT": {
+    "message": "Tap the label"
+  },
+  "w_tapP": {
+    "message": "It explains in plain words what it means and how we know."
+  },
+  "w_privT": {
+    "message": "Your privacy"
+  },
+  "w_privP": {
+    "message": "Everything happens on your computer. Nothing you see is sent to us."
+  },
+  "w_tipsH2": {
+    "message": "Two useful tips"
+  },
+  "w_pinT": {
+    "message": "Keep the icon in view"
+  },
+  "w_pinP": {
+    "message": "Click the puzzle piece at the top right of your browser and pin Is It AI?. The icon then shows how many AI pictures a page has."
+  },
+  "w_pauseT": {
+    "message": "Pause it on a website"
+  },
+  "w_pauseP": {
+    "message": "Open the icon and choose “Pause here” to switch the labels off on that website. You can turn them back on the same way."
+  },
+  "w_cta": {
+    "message": "Read the short guide"
+  },
+  "w_warnP": {
+    "message": "Many AI pictures carry no mark at all, so we cannot spot them. The short guide shows how to check for yourself."
+  }
+}

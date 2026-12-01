@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI label test</title>
+  </head>
+  <body style="font-family: system-ui; padding: 24px">
+    <h1>Label test</h1>
+    <p>Large image: should get the AI chip.</p>
+    <img
+      src="https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/10c7f428-5f6f-49d4-b7f9-2ea67740e21f/anim=false,width=800,optimized=true/Krea2_00010_uppqa_1794320413_cleaned.jpeg"
+      width="400"
+    />
+    <p>Small image: no chip.</p>
+    <img
+      src="https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/10c7f428-5f6f-49d4-b7f9-2ea67740e21f/anim=false,width=800,optimized=true/Krea2_00010_uppqa_1794320413_cleaned.jpeg"
+      width="60"
+    />
+    <p>Image inside a clipped box: the explanation must not be cut off.</p>
+    <div
+      style="overflow: hidden; width: 220px; height: 220px; position: relative"
+    >
+      <img
+        src="https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/10c7f428-5f6f-49d4-b7f9-2ea67740e21f/anim=false,width=800,optimized=true/Krea2_00010_uppqa_1794320413_cleaned.jpeg"
+        width="220"
+      />
+    </div>
+    <div style="height: 1200px"></div>
+  </body>
+</html>
