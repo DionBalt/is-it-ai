@@ -53,7 +53,7 @@ function setStatus(big, text, found) {
     if (videos) parts.push(count(videos, "videosOne", "videosMany"));
     if (pictures) parts.push(count(pictures, "picturesOne", "picturesMany"));
     setStatus(parts.join(t("and")), "", true);
-    el("text").innerHTML = t("eachHasLabel").replace("%CHIP%", CHIP);
+    setMarkup(el("text"), t("eachHasLabel").replace("%CHIP%", CHIP));
     el("site").textContent = s.site;
     el("file").textContent = s.file;
     el("video").textContent = videos;

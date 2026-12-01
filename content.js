@@ -47,6 +47,13 @@ const STYLE = `
   .sub { color: #4A4F59; font-size: 15px; }
 `;
 
+// Builds DOM from markup that ships inside the extension (never from page content).
+// DOMParser instead of innerHTML, as Firefox's add-on review asks.
+function setMarkup(target, markup) {
+  const doc = new DOMParser().parseFromString(markup, "text/html");
+  target.replaceChildren(...doc.head.childNodes, ...doc.body.childNodes);
+}
+
 function isBlocked(url) {
   try {
     const host = new URL(url, location.href).hostname;
@@ -81,7 +88,7 @@ const TEXT = { picture: "textPicture", video: "textVideo" };
 function createLabel(reason, kind, what) {
   const host = document.createElement("span");
   const root = host.attachShadow({ mode: "open" });
-  root.innerHTML = `<style>${STYLE}</style>
+  setMarkup(root, `<style>${STYLE}</style>
     <button class="badge" aria-expanded="false" aria-label="${t("labelAria")}">
       <span class="chip" aria-hidden="true">${ICON_SM}AI</span>
     </button>
@@ -91,7 +98,7 @@ function createLabel(reason, kind, what) {
       <p>${t(TEXT[what])}</p>
       <div class="why">${WHY_ICON[kind]}<span><b>${t("howWeKnow")}</b> ${reason}.</span></div>
       <button class="more">${t("guideLink")} ${ARROW}</button>
-    </div>`;
+    </div>`);
 
   const badge = root.querySelector(".badge");
   const chip = root.querySelector(".chip");
@@ -222,7 +229,7 @@ function showSiteNotice() {
   const host = document.createElement("div");
   host.style.cssText = "position:fixed; left:16px; bottom:16px; z-index:2147483647;";
   const root = host.attachShadow({ mode: "open" });
-  root.innerHTML = `<style>${STYLE}</style>
+  setMarkup(root, `<style>${STYLE}</style>
     <div class="bar" role="region" aria-label="${t("noticeAria")}">
       ${ICON}
       <div style="flex:1; display:flex; flex-direction:column; gap:4px">
@@ -231,7 +238,7 @@ function showSiteNotice() {
         <button class="more">${t("guideLink")} ${ARROW}</button>
       </div>
       <button class="close" aria-label="${t("closeNotice")}">${CLOSE}</button>
-    </div>`;
+    </div>`);
   root.querySelector(".close").addEventListener("click", () => host.remove());
   root.querySelector(".more").addEventListener("click", openGuide);
   document.documentElement.appendChild(host);
