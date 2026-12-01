@@ -11,8 +11,8 @@ Keep this file up to date when the extension changes, so every store says the sa
 
 ## Category
 
-- Chrome Web Store: Tools
-- Firefox Add-ons: Other
+- Chrome Web Store: Accessibility
+- Firefox Add-ons: Photos, Music & Videos; Social & Communication (tags: privacy, social media, youtube)
 
 ---
 
